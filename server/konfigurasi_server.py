@@ -1,0 +1,19 @@
+"""
+konfigurasi_server.py
+Konfigurasi runtime server chat TCP.
+"""
+
+from bersama.konstanta_jaringan import (
+    SERVER_HOST,
+    PORT_SERVER,
+    MAKSIMUM_ANTRIAN_KONEKSI,
+    WAKTU_TIMEOUT_SOCKET,
+)
+
+SERVER_HOST = SERVER_HOST
+SERVER_PORT = PORT_SERVER
+
+SERVER_BACKLOG = MAKSIMUM_ANTRIAN_KONEKSI
+SERVER_TIMEOUT = WAKTU_TIMEOUT_SOCKET
+
+MODE_DAEMON_THREAD = True
